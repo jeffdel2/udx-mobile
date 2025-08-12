@@ -76,7 +76,7 @@ A React Native mobile application that provides the same authentication, authori
 - npm or yarn
 - Expo CLI
 - iOS Simulator (for iOS development)
-- Android Studio (for Android development)
+- Android Studio (for Android development) - See [Android Studio Setup Guide](ANDROID_STUDIO_SETUP.md)
 
 ### Installation
 
@@ -113,6 +113,31 @@ A React Native mobile application that provides the same authentication, authori
    - Press `i` for iOS simulator
    - Press `a` for Android emulator
    - Scan QR code with Expo Go app for physical device
+
+### Running on Android Studio
+
+For a full Android development experience with Android Studio:
+
+1. **Quick Setup** (Linux only):
+   ```bash
+   ./setup-android.sh
+   ```
+
+2. **Manual Setup**: Follow the [Android Studio Setup Guide](ANDROID_STUDIO_SETUP.md)
+
+3. **Open in Android Studio**:
+   - Launch Android Studio
+   - Open the `android` folder from this project
+   - Build and run the project
+
+4. **Command Line**:
+   ```bash
+   # Start Metro bundler
+   npm start
+   
+   # In another terminal, run on Android
+   npm run android
+   ```
 
 ## 📁 Project Structure
 
